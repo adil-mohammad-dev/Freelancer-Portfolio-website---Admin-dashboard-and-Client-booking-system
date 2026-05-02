@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="admin-container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Hemanth</h2>
+    <ul>
+      <li>🏠 Dashboard</li>
+      <li>📋 Bookings</li>
+      <li>⚙ Settings</li>
+      <li onclick="logout()">🚪 Logout</li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <h2>Dashboard Overview</h2>
+
+    <div class="stats-cards">
+      <div class="stat">Total<br><strong>25</strong></div>
+      <div class="stat">Pending<br><strong>8</strong></div>
+      <div class="stat">Confirmed<br><strong>12</strong></div>
+    </div>
+
+    <canvas id="chart" height="100"></canvas>
+
+  </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+<div id="toast"></div>
+<div id="loader"></div>
+
+</body>
+</html>

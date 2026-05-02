@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Services</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- 🔷 Header -->
+  <header>
+    <h2>Freelancer Portfolio</h2>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="service.html">Services</a>
+      <a href="booking.html">Book</a>
+      <a href="my-bookings.html">My Bookings</a>
+      <a href="admin-login.html">Admin</a>
+    </nav>
+    <button id="themeToggle" onclick="toggleDarkMode()">🌙</button>
+  </header>
+
+  <!-- 🔷 Services Section -->
+  <section class="services-page">
+
+    <h2>My Services</h2>
+    <p class="subtitle">Choose the service that fits your needs</p>
+
+    <!-- 🔍 Search -->
+    <input type="text" id="search" placeholder="Search services..." onkeyup="filterServices()">
+
+    <!-- 🎯 Filter Buttons -->
+    <div class="filters">
+      <button onclick="filterCategory('all')">All</button>
+      <button onclick="filterCategory('frontend')">Frontend</button>
+      <button onclick="filterCategory('design')">Design</button>
+      <button onclick="filterCategory('backend')">Backend</button>
+    </div>
+
+    <!-- 🧩 Services Grid -->
+    <div class="services-grid" id="servicesGrid">
+
+      <div class="service-card" data-category="frontend">
+        <h3>Web Development</h3>
+        <p>Responsive modern websites</p>
+        <span class="price">₹5000</span>
+        <button onclick="goToBooking('Web Development')">Book</button>
+      </div>
+
+      <div class="service-card" data-category="design">
+        <h3>UI/UX Design</h3>
+        <p>Clean and modern UI</p>
+        <span class="price">₹3000</span>
+        <button onclick="goToBooking('UI/UX Design')">Book</button>
+      </div>
+
+      <div class="service-card" data-category="backend">
+        <h3>Python Development</h3>
+        <p>APIs and backend systems</p>
+        <span class="price">₹4000</span>
+        <button onclick="goToBooking('Python Dev')">Book</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- 📊 Compare Plans -->
+  <section class="compare">
+    <h2>Compare Plans</h2>
+
+    <table class="compare-table">
+      <tr>
+        <th>Feature</th>
+        <th>Basic</th>
+        <th>Pro</th>
+        <th>Premium</th>
+      </tr>
+
+      <tr>
+        <td>Price</td>
+        <td>₹3000</td>
+        <td>₹5000</td>
+        <td>₹8000</td>
+      </tr>
+
+      <tr>
+        <td>Responsive Design</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+      </tr>
+
+      <tr>
+        <td>Support</td>
+        <td>❌</td>
+        <td>✔</td>
+        <td>✔</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+  <div id="toast"></div>
+  <div id="loader"></div>
+
+</body>
+</html>

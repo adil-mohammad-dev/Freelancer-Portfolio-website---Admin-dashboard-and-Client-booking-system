@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Service</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 🔷 Header -->
+  <header>
+    <h2>Freelancer Portfolio</h2>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="service.html">Services</a>
+      <a href="booking.html">Book</a>
+      <a href="my-bookings.html">My Bookings</a>
+      <a href="admin-login.html">Admin</a>
+    </nav>
+    <button id="themeToggle" onclick="toggleDarkMode()">🌙</button>
+  </header>
+
+  <!-- 🔷 Booking Form -->
+  <section class="fade-in">
+    <h2>Book a Service</h2>
+
+    <form onsubmit="submitBooking(event)">
+      
+      <input type="text" id="name" placeholder="Your Name" required><br><br>
+
+      <input type="email" id="email" placeholder="Your Email" required><br><br>
+
+      <select id="service">
+        <option>Web Development</option>
+        <option>UI/UX Design</option>
+      </select><br><br>
+
+      <input type="date" id="date" required><br><br>
+
+      <textarea id="message" placeholder="Your Message"></textarea><br><br>
+
+      <button type="submit">Submit Booking</button>
+
+    </form>
+  </section>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+  <div id="toast"></div>
+  <div id="loader"></div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Freelancer Portfolio</title>
+
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 🔷 Header -->
+  <header>
+    <h2>Freelancer Portfolio</h2>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="service.html">Services</a>
+      <a href="booking.html">Book</a>
+      <a href="my-bookings.html">My Bookings</a>
+      <a href="admin-login.html">Admin</a>
+    </nav>
+    <button id="themeToggle" onclick="toggleDarkMode()">🌙</button>
+  </header>
+
+  <!-- 🔷 Hero Section -->
+  <section class="hero fade-in">
+
+    <div class="hero-left">
+      <h1>Hi, I'm <span>Hemanth</span></h1>
+      <p class="tagline">Frontend Developer & UI Designer</p>
+
+      <p class="desc">
+        I craft modern, responsive and visually stunning web applications
+        that deliver real user experience.
+      </p>
+
+      <div class="hero-buttons">
+        <button onclick="goToServices()">Book a Service</button>
+        <button class="secondary">View Portfolio</button>
+      </div>
+
+      <div class="stats">
+        <div><strong>50+</strong><span>Projects</span></div>
+        <div><strong>20+</strong><span>Clients</span></div>
+        <div><strong>2+</strong><span>Years</span></div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <img src="https://i.pravatar.cc/300" alt="profile">
+    </div>
+
+  </section>
+
+  <section class="features fade-in">
+    <h2>Why Choose Me?</h2>
+
+    <div class="features-grid">
+      <div>⚡ Fast Delivery</div>
+      <div>🎯 Quality Work</div>
+      <div>💬 24/7 Support</div>
+    </div>
+  </section>
+
+  <section class="pricing">
+    <h2>Pricing Plans</h2>
+
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Basic</h3>
+        <p>$50</p>
+        <button>Choose</button>
+      </div>
+
+      <div class="price-card popular">
+        <h3>Pro</h3>
+        <p>$100</p>
+        <button>Choose</button>
+      </div>
+
+      <div class="price-card">
+        <h3>Premium</h3>
+        <p>$200</p>
+        <button>Choose</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔷 Footer -->
+  <footer>
+    <p>© 2026 Freelancer Portfolio</p>
+  </footer>
+
+  <!-- JS Link -->
+  <script src="script.js"></script>
+
+  <div id="toast"></div>
+  <div id="loader"></div>
+
+</body>
+</html>
